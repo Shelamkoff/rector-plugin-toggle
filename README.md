@@ -9,6 +9,6 @@ The package uses the shared [Rector document model](https://github.com/Shelamkof
 - `@shelamkoff/rector-plugin-toggle` — JavaScript module and TypeScript declarations.
 - `@shelamkoff/rector-plugin-toggle/styles.css` — Stylesheet.
 
-[Original toggle source and integration tests](https://github.com/Shelamkoff/rector-distribution/tree/738f6958baefc862f97d9ccd217af6fab79353fd/plugins/toggle)
+[Package source](./src) · [Integration tests](https://github.com/Shelamkoff/editor/tree/master/docs/tests/integration)
 
 [MIT license](LICENSE)
