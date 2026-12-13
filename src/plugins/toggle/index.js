@@ -19,10 +19,10 @@ let sequence=0
 /**
  * Create the immutable Toggle v2 definition with model-owned open state.
  * @param {{injectStyles?: boolean, css?: string}} [config]
- * @returns {import('../../plugin-kit/types').BlockPluginDefinition<{title:string,content:string,open:boolean}>}
+ * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<{title:string,content:string,open:boolean}>}
  */
 export function createTogglePlugin(config = {}) {
-  /** @type {import('../../plugin-kit/types').BlockCapabilities<{title:string,content:string,open:boolean}>} */
+  /** @type {import('@shelamkoff/rector-model/plugin-kit/types').BlockCapabilities<{title:string,content:string,open:boolean}>} */
   const capabilities=Object.freeze({
     selectionSlice:createTextSelectionSlice(toggleDataSchema),
     formatting:Object.freeze({inlineTools:true}),
@@ -36,7 +36,7 @@ export function createTogglePlugin(config = {}) {
         }
       },
     }),
-    shortcuts:Object.freeze(/** @type {import('../../plugin-kit/types').ShortcutCapability<any>} */ ({
+    shortcuts:Object.freeze(/** @type {import('@shelamkoff/rector-model/plugin-kit/types').ShortcutCapability<any>} */ ({
       handle(input,data){
         if(input.fieldKey==='title'&&input.key==='Enter'&&!input.shiftKey){
           return {kind:'update',data:{...data,open:true},focus:{fieldKey:'content',offset:'start'}}
